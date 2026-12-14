@@ -1,14 +1,30 @@
 ## Open Parkinson’s Research
 
-How can we tell whether a treatment helped people with Parkinson’s? Start with two studies that illustrate why the outcome matters. Both summaries are available in English and Italian.
+**What did the researchers measure, and what changed for people living with Parkinson’s?** Explore the evidence behind a question, read a study in plain language or go straight to the original publication.
 
-| Question | Read the study | Check the source |
-| --- | --- | --- |
-| Did people fare better when a scan showed less iron in the brain? | [FAIRPARK-II](https://github.com/OSRPC/open-parkinsons-research/blob/main/trials/NCT02655315.md) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/36449420/) |
-| What can a movement examination tell us about everyday activities? | [LIXIPARK](https://github.com/OSRPC/open-parkinsons-research/blob/main/trials/NCT03439943.md) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/38598572/) |
+**[127 publications](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 trial summaries](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [In italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/In-italiano) · [International resources](https://github.com/OSRPC/open-parkinsons-research/wiki/International-resources)**
 
-**In italiano** · Le due schede spiegano che cosa hanno misurato i ricercatori e quali domande restano aperte. Puoi proporre una fonte o correggere una frase, anche in italiano.
+| I want to understand… | Start here |
+| --- | --- |
+| What a diagnosis means | [Parkinson disease and diagnosis](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-diagnosis) · [Glossary](https://github.com/OSRPC/open-parkinsons-research/wiki/Glossary) |
+| How symptoms affect everyday life | [Communication and care](https://github.com/OSRPC/open-parkinsons-research/wiki/Communication-and-care) · [Exercise and falls](https://github.com/OSRPC/open-parkinsons-research/wiki/Exercise-and-falls) · [Nonmotor symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Nonmotor-symptoms) |
+| What treatment studies measured | [Levodopa and motor symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Levodopa-and-motor-symptoms) · [Infusions and surgery](https://github.com/OSRPC/open-parkinsons-research/wiki/Infusions-and-surgery) |
+| Whether a therapy might change progression | [Trials to slow progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-to-slow-progression) · [Antibodies and targeted therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Antibodies-and-targeted-therapies) · [Cell and gene therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-and-gene-therapies) |
+| Why Parkinson’s develops and how it is studied | [Genetics and ancestry](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetics-and-ancestry) · [Biology and environment](https://github.com/OSRPC/open-parkinsons-research/wiki/Biology-and-environment) · [Biomarkers and progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-progression) |
+| Who is represented in the research | [Global burden and access](https://github.com/OSRPC/open-parkinsons-research/wiki/Global-burden-and-access) · [International resources](https://github.com/OSRPC/open-parkinsons-research/wiki/International-resources) |
 
-**Working drafts · 14 December 2026.** AI-assisted. Independent scientific, community and translation reviews are pending. For research and education only. Discuss personal treatment decisions with a qualified clinician. Please keep personal health information out of public posts.
+### Three studies to start with
 
-[Suggest a study or correction](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose) · [Evidence policy](https://github.com/OSRPC/open-parkinsons-research/blob/main/docs/EVIDENCE_POLICY.md) · [How to contribute](https://github.com/OSRPC/open-parkinsons-research/blob/main/CONTRIBUTING.md) · [CC BY 4.0 for original project text](https://github.com/OSRPC/open-parkinsons-research/blob/main/LICENSE.md)
+- **[Can people feel a difference when they speak?](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-PD-COMM)** PD COMM asked people how their voice affected their lives.
+- **[What if a scan improves while symptoms worsen?](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-FAIRPARK-II)** FAIRPARK-II shows why a clinical outcome matters.
+- **[Does starting levodopa earlier affect progression?](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-LEAP)** LEAP includes a separate five-year follow-up.
+
+### For readers and contributors
+
+[Search the CSV catalogue](https://github.com/OSRPC/open-parkinsons-research/blob/main/evidence/bibliography.csv) · [Methods and publication notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) · [Research data](https://github.com/OSRPC/open-parkinsons-research/blob/main/RESOURCES.md) · [Suggest a study or correction](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose)
+
+**In italiano** · [Scegli una delle dodici domande](https://github.com/OSRPC/open-parkinsons-research/wiki/In-italiano) e leggi la sintesi in italiano. Puoi segnalare fonti e correzioni per iscritto.
+
+**14 December 2026 · Selected bibliography · Drafts.** This collection is incomplete. AI-assisted writing and source checks await independent scientific, community and translation reviews. It is for education. Please discuss personal care with a qualified professional and keep health information out of public posts.
+
+[Review policy](https://github.com/OSRPC/open-parkinsons-research/blob/main/docs/EVIDENCE_POLICY.md) · [Contribute](https://github.com/OSRPC/open-parkinsons-research/blob/main/CONTRIBUTING.md) · [CC BY 4.0 for original text](https://github.com/OSRPC/open-parkinsons-research/blob/main/LICENSE.md)
