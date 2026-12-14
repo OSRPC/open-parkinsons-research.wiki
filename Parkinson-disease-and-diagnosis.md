@@ -23,16 +23,16 @@ In the [MDS-UPDRS](https://pubmed.ncbi.nlm.nih.gov/19025984/), Part I covers non
 | [Parkinson’s disease across the course of illness](https://pubmed.ncbi.nlm.nih.gov/33848468/) | Review | Bastiaan R Bloem · Lancet · 2021 · [DOI](https://doi.org/10.1016/S0140-6736(21)00218-X) |
 | [From mechanisms to diagnosis and management](https://pubmed.ncbi.nlm.nih.gov/28332488/) | Review | Werner Poewe · Nat Rev Dis Primers · 2017 · [DOI](https://doi.org/10.1038/nrdp.2017.13) |
 | [How clinicians identify Parkinson’s disease](https://pubmed.ncbi.nlm.nih.gov/26474316/) | Clinical criteria | Ronald B Postuma · Mov Disord · 2015 · [DOI](https://doi.org/10.1002/mds.26424) |
-| [When to consider atypical parkinsonian disorders](https://pubmed.ncbi.nlm.nih.gov/39185098/) | Consensus | Michiko K Bruno · Neurol Clin Pract · 2024 · [DOI](https://doi.org/10.1212/CPJ.0000000000200345) |
+| [When to consider atypical parkinsonian disorders](https://pubmed.ncbi.nlm.nih.gov/39185098/) | Consensus | Michiko K Bruno · Neurol Clin Pract · 2024 · [DOI](https://doi.org/10.1212/CPJ.0000000000200345) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11341009/) · Correction linked · [39399569](https://pubmed.ncbi.nlm.nih.gov/39399569/) |
 | [Before a clinical diagnosis, what can risk markers tell us?](https://pubmed.ncbi.nlm.nih.gov/31412427/) | Research criteria | Sebastian Heinzel · Mov Disord · 2019 · [DOI](https://doi.org/10.1002/mds.27802) |
 | [Young-onset disease and quality of life](https://pubmed.ncbi.nlm.nih.gov/31176633/) | Review | Raja Mehanna · Parkinsonism Relat Disord · 2019 · [DOI](https://doi.org/10.1016/j.parkreldis.2019.06.001) |
-| [Sex differences across Parkinson’s research](https://pubmed.ncbi.nlm.nih.gov/31282427/) | Review | Silvia Cerri · J Parkinsons Dis · 2019 · [DOI](https://doi.org/10.3233/JPD-191683) |
+| [Sex differences across Parkinson’s research](https://pubmed.ncbi.nlm.nih.gov/31282427/) | Review | Silvia Cerri · J Parkinsons Dis · 2019 · [DOI](https://doi.org/10.3233/JPD-191683) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6700650/) |
 | [What the four parts of the MDS-UPDRS measure](https://pubmed.ncbi.nlm.nih.gov/19025984/) | Scale validation | Christopher G Goetz · Mov Disord · 2008 · [DOI](https://doi.org/10.1002/mds.22340) |
 | [PDQ-39 and patient-reported quality of life](https://pubmed.ncbi.nlm.nih.gov/7613534/) | Scale validation | V Peto · Qual Life Res · 1995 · [DOI](https://doi.org/10.1007/BF02260863) |
 | [NMSQuest and symptoms people may not mention in clinic](https://pubmed.ncbi.nlm.nih.gov/16547944/) | Questionnaire | Kallol Ray Chaudhuri · Mov Disord · 2006 · [DOI](https://doi.org/10.1002/mds.20844) |
-| [Which questions did people affected by Parkinson’s prioritise in the UK?](https://pubmed.ncbi.nlm.nih.gov/25500772/) | Priority setting | Katherine H O Deane · BMJ Open · 2014 · [DOI](https://doi.org/10.1136/bmjopen-2014-006434) |
+| [Which questions did people affected by Parkinson’s prioritise in the UK?](https://pubmed.ncbi.nlm.nih.gov/25500772/) | Priority setting | Katherine H O Deane · BMJ Open · 2014 · [DOI](https://doi.org/10.1136/bmjopen-2014-006434) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4281559/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Global burden and access](https://github.com/OSRPC/open-parkinsons-research/wiki/Global-burden-and-access)
 
