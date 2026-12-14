@@ -24,19 +24,19 @@ The trials of [isradipine](https://pubmed.ncbi.nlm.nih.gov/32227247/), [creatine
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [Drug trials conducted from 2015 to 2024](https://pubmed.ncbi.nlm.nih.gov/42187233/) | Pipeline review | Susan Buff · J Parkinsons Dis · 2026 · [DOI](https://doi.org/10.1177/1877718X261454154) |
+| [Drug trials conducted from 2015 to 2024](https://pubmed.ncbi.nlm.nih.gov/42187233/) | Pipeline review | Susan Buff · J Parkinsons Dis · 2026 · [DOI](https://doi.org/10.1177/1877718X261454154) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13442941/) |
 | [FAIRPARK-II and the difference between brain iron and symptoms](https://pubmed.ncbi.nlm.nih.gov/36449420/) | Randomised trial | David Devos · N Engl J Med · 2022 · [DOI](https://doi.org/10.1056/NEJMoa2209254) |
 | [LIXIPARK and movement scores with lixisenatide](https://pubmed.ncbi.nlm.nih.gov/38598572/) | Phase 2 trial | Wassilios G Meissner · N Engl J Med · 2024 · [DOI](https://doi.org/10.1056/NEJMoa2312323) |
 | [NLY01 in early untreated disease](https://pubmed.ncbi.nlm.nih.gov/38101901/) | Phase 2 trial | Andrew McGarry · Lancet Neurol · 2024 · [DOI](https://doi.org/10.1016/S1474-4422(23)00378-2) |
-| [Earlier exenatide study published in 2017](https://pubmed.ncbi.nlm.nih.gov/28781108/) | Randomised trial | Dilan Athauda · Lancet · 2017 · [DOI](https://doi.org/10.1016/S0140-6736(17)31585-4) |
+| [Earlier exenatide study published in 2017](https://pubmed.ncbi.nlm.nih.gov/28781108/) | Randomised trial | Dilan Athauda · Lancet · 2017 · [DOI](https://doi.org/10.1016/S0140-6736(17)31585-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5831666/) |
 | [Exenatide in the UK, expression of concern issued in 2026](https://pubmed.ncbi.nlm.nih.gov/39919773/) | Phase 3 trial | Nirosen Vijiaratnam · Lancet · 2025 · [DOI](https://doi.org/10.1016/S0140-6736(24)02808-3) · **Expression of concern** · [notice](https://pubmed.ncbi.nlm.nih.gov/42330995/) · interpretation on hold |
-| [SURE-PD3, inosine and blood urate](https://pubmed.ncbi.nlm.nih.gov/34519802/) | Randomised trial | Parkinson Study Group SURE-PD3 Investigators · JAMA · 2021 · [DOI](https://doi.org/10.1001/jama.2021.10207) |
-| [STEADY-PD III and isradipine](https://pubmed.ncbi.nlm.nih.gov/32227247/) | Randomised trial | Parkinson Study Group STEADY-PD III Investigators · Ann Intern Med · 2020 · [DOI](https://doi.org/10.7326/M19-2534) |
-| [Creatine and clinical progression](https://pubmed.ncbi.nlm.nih.gov/25668262/) | Randomised trial | Writing Group for the NINDS Exploratory Trials in Parkinson Disease (NET-PD) Investigators · JAMA · 2015 · [DOI](https://doi.org/10.1001/jama.2015.120) |
+| [SURE-PD3, inosine and blood urate](https://pubmed.ncbi.nlm.nih.gov/34519802/) | Randomised trial | Parkinson Study Group SURE-PD3 Investigators · JAMA · 2021 · [DOI](https://doi.org/10.1001/jama.2021.10207) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441591/) |
+| [STEADY-PD III and isradipine](https://pubmed.ncbi.nlm.nih.gov/32227247/) | Randomised trial | Parkinson Study Group STEADY-PD III Investigators · Ann Intern Med · 2020 · [DOI](https://doi.org/10.7326/M19-2534) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7465126/) |
+| [Creatine and clinical progression](https://pubmed.ncbi.nlm.nih.gov/25668262/) | Randomised trial | Writing Group for the NINDS Exploratory Trials in Parkinson Disease (NET-PD) Investigators · JAMA · 2015 · [DOI](https://doi.org/10.1001/jama.2015.120) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4349346/) |
 | [QE3 and coenzyme Q10](https://pubmed.ncbi.nlm.nih.gov/24664227/) | Randomised trial | Parkinson Study Group QE3 Investigators · JAMA Neurol · 2014 · [DOI](https://doi.org/10.1001/jamaneurol.2014.131) |
 | [AZA-PD and azathioprine](https://pubmed.ncbi.nlm.nih.gov/41389828/) | Phase 2 trial | Julia C Greenland · Lancet Neurol · 2026 · [DOI](https://doi.org/10.1016/S1474-4422(25)00386-2) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Antibodies and targeted therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Antibodies-and-targeted-therapies)
 
