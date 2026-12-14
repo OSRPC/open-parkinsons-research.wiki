@@ -22,17 +22,17 @@ The [PDSAFE trial](https://pubmed.ncbi.nlm.nih.gov/30944149/) counted the propor
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [Physical therapy for Parkinson’s disease](https://pubmed.ncbi.nlm.nih.gov/34963139/) | Practice guideline | Jacqueline A Osborne · Phys Ther · 2022 · [DOI](https://doi.org/10.1093/ptj/pzab302) · Correction linked · [36029042](https://pubmed.ncbi.nlm.nih.gov/36029042/) |
-| [Comparing exercise approaches for movement and quality of life](https://pubmed.ncbi.nlm.nih.gov/38588457/) | Cochrane review | Moritz Ernst · Cochrane Database Syst Rev · 2024 · [DOI](https://doi.org/10.1002/14651858.CD013856.pub3) |
-| [Which interventions reduce falls?](https://pubmed.ncbi.nlm.nih.gov/35665915/) | Cochrane review | Natalie E Allen · Cochrane Database Syst Rev · 2022 · [DOI](https://doi.org/10.1002/14651858.CD011574.pub2) |
+| [Physical therapy for Parkinson’s disease](https://pubmed.ncbi.nlm.nih.gov/34963139/) | Practice guideline | Jacqueline A Osborne · Phys Ther · 2022 · [DOI](https://doi.org/10.1093/ptj/pzab302) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9046970/) · Correction linked · [36029042](https://pubmed.ncbi.nlm.nih.gov/36029042/) |
+| [Comparing exercise approaches for movement and quality of life](https://pubmed.ncbi.nlm.nih.gov/38588457/) | Cochrane review | Moritz Ernst · Cochrane Database Syst Rev · 2024 · [DOI](https://doi.org/10.1002/14651858.CD013856.pub3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11001292/) |
+| [Which interventions reduce falls?](https://pubmed.ncbi.nlm.nih.gov/35665915/) | Cochrane review | Natalie E Allen · Cochrane Database Syst Rev · 2022 · [DOI](https://doi.org/10.1002/14651858.CD011574.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9169540/) |
 | [Park-in-Shape and supervised aerobic activity at home](https://pubmed.ncbi.nlm.nih.gov/31521532/) | Randomised trial | Nicolien M van der Kolk · Lancet Neurol · 2019 · [DOI](https://doi.org/10.1016/S1474-4422(19)30285-6) |
-| [Tai chi and postural stability](https://pubmed.ncbi.nlm.nih.gov/22316445/) | Randomised trial | Fuzhong Li · N Engl J Med · 2012 · [DOI](https://doi.org/10.1056/NEJMoa1107911) |
-| [SPARX and high-intensity treadmill exercise](https://pubmed.ncbi.nlm.nih.gov/29228079/) | Phase 2 trial | Margaret Schenkman · JAMA Neurol · 2018 · [DOI](https://doi.org/10.1001/jamaneurol.2017.3517) |
-| [PDSAFE and repeated falls at home](https://pubmed.ncbi.nlm.nih.gov/30944149/) | Randomised trial | Kim Chivers Seymour · J Neurol Neurosurg Psychiatry · 2019 · [DOI](https://doi.org/10.1136/jnnp-2018-319448) |
+| [Tai chi and postural stability](https://pubmed.ncbi.nlm.nih.gov/22316445/) | Randomised trial | Fuzhong Li · N Engl J Med · 2012 · [DOI](https://doi.org/10.1056/NEJMoa1107911) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3285459/) |
+| [SPARX and high-intensity treadmill exercise](https://pubmed.ncbi.nlm.nih.gov/29228079/) | Phase 2 trial | Margaret Schenkman · JAMA Neurol · 2018 · [DOI](https://doi.org/10.1001/jamaneurol.2017.3517) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5838616/) |
+| [PDSAFE and repeated falls at home](https://pubmed.ncbi.nlm.nih.gov/30944149/) | Randomised trial | Kim Chivers Seymour · J Neurol Neurosurg Psychiatry · 2019 · [DOI](https://doi.org/10.1136/jnnp-2018-319448) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6585265/) |
 | [Argentine tango and motor and nonmotor outcomes](https://pubmed.ncbi.nlm.nih.gov/25847555/) | Randomised trial | Silvia Rios Romenets · Complement Ther Med · 2015 · [DOI](https://doi.org/10.1016/j.ctim.2015.01.015) |
-| [Training interventions for freezing of gait](https://pubmed.ncbi.nlm.nih.gov/34508083/) | Systematic review | Moran Gilat · NPJ Parkinsons Dis · 2021 · [DOI](https://doi.org/10.1038/s41531-021-00224-4) |
+| [Training interventions for freezing of gait](https://pubmed.ncbi.nlm.nih.gov/34508083/) | Systematic review | Moran Gilat · NPJ Parkinsons Dis · 2021 · [DOI](https://doi.org/10.1038/s41531-021-00224-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8433229/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Communication and care](https://github.com/OSRPC/open-parkinsons-research/wiki/Communication-and-care)
 
