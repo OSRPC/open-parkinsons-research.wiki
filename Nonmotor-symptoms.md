@@ -20,20 +20,20 @@ Sleep, mood, thinking, pain and changes in automatic body functions may have a l
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [Treatments for symptoms beyond movement](https://pubmed.ncbi.nlm.nih.gov/30653247/) | Evidence review | Klaus Seppi · Mov Disord · 2019 · [DOI](https://doi.org/10.1002/mds.27602) |
+| [Treatments for symptoms beyond movement](https://pubmed.ncbi.nlm.nih.gov/30653247/) | Evidence review | Klaus Seppi · Mov Disord · 2019 · [DOI](https://doi.org/10.1002/mds.27602) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6916382/) · Correction linked · [31091362](https://pubmed.ncbi.nlm.nih.gov/31091362/) |
 | [Rivastigmine and dementia associated with Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/15590953/) | Randomised trial | Murat Emre · N Engl J Med · 2004 · [DOI](https://doi.org/10.1056/NEJMoa041470) |
 | [Pimavanserin and psychosis in Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/24183563/) | Randomised trial | Jeffrey Cummings · Lancet · 2014 · [DOI](https://doi.org/10.1016/S0140-6736(13)62106-6) · Correction linked · [see record](https://pubmed.ncbi.nlm.nih.gov/24183563/) |
-| [Antidepressants for depression in Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/22496199/) | Randomised trial | I H Richard · Neurology · 2012 · [DOI](https://doi.org/10.1212/WNL.0b013e3182516244) |
-| [Telephone cognitive behavioural therapy for depression](https://pubmed.ncbi.nlm.nih.gov/32238507/) | Randomised trial | Roseanne D Dobkin · Neurology · 2020 · [DOI](https://doi.org/10.1212/WNL.0000000000009292) |
-| [RECOVER and sleep and early morning function](https://pubmed.ncbi.nlm.nih.gov/21322021/) | Randomised trial | Claudia Trenkwalder · Mov Disord · 2011 · [DOI](https://doi.org/10.1002/mds.23441) |
+| [Antidepressants for depression in Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/22496199/) | Randomised trial | I H Richard · Neurology · 2012 · [DOI](https://doi.org/10.1212/WNL.0b013e3182516244) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3324323/) |
+| [Telephone cognitive behavioural therapy for depression](https://pubmed.ncbi.nlm.nih.gov/32238507/) | Randomised trial | Roseanne D Dobkin · Neurology · 2020 · [DOI](https://doi.org/10.1212/WNL.0000000000009292) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282876/) |
+| [RECOVER and sleep and early morning function](https://pubmed.ncbi.nlm.nih.gov/21322021/) | Randomised trial | Claudia Trenkwalder · Mov Disord · 2011 · [DOI](https://doi.org/10.1002/mds.23441) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3072524/) |
 | [Droxidopa and symptoms on standing](https://pubmed.ncbi.nlm.nih.gov/25487613/) | Randomised trial | Robert A Hauser · Mov Disord · 2015 · [DOI](https://doi.org/10.1002/mds.26086) |
-| [Probiotics and constipation](https://pubmed.ncbi.nlm.nih.gov/42634734/) | Randomised trial | Saeedeh Zareie · Curr J Neurol · 2025 · [DOI](https://doi.org/10.18502/cjn.v24i3.21596) |
+| [Probiotics and constipation](https://pubmed.ncbi.nlm.nih.gov/42634734/) | Randomised trial | Saeedeh Zareie · Curr J Neurol · 2025 · [DOI](https://doi.org/10.18502/cjn.v24i3.21596) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13500074/) |
 | [PANDA and severe chronic pain](https://pubmed.ncbi.nlm.nih.gov/26494524/) | Randomised trial | Claudia Trenkwalder · Lancet Neurol · 2015 · [DOI](https://doi.org/10.1016/S1474-4422(15)00243-4) |
 | [Impulse control disorders and medication use](https://pubmed.ncbi.nlm.nih.gov/20457959/) | Cross-sectional study | Daniel Weintraub · Arch Neurol · 2010 · [DOI](https://doi.org/10.1001/archneurol.2010.65) |
-| [Cognitive behavioural therapy for anxiety](https://pubmed.ncbi.nlm.nih.gov/33617699/) | Randomised trial | Anja J H Moonen · Mov Disord · 2021 · [DOI](https://doi.org/10.1002/mds.28533) |
-| [Fatigue interventions and gaps in the evidence](https://pubmed.ncbi.nlm.nih.gov/26447539/) | Cochrane review | Roy G Elbers · Cochrane Database Syst Rev · 2015 · [DOI](https://doi.org/10.1002/14651858.CD010925.pub2) |
+| [Cognitive behavioural therapy for anxiety](https://pubmed.ncbi.nlm.nih.gov/33617699/) | Randomised trial | Anja J H Moonen · Mov Disord · 2021 · [DOI](https://doi.org/10.1002/mds.28533) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9290129/) |
+| [Fatigue interventions and gaps in the evidence](https://pubmed.ncbi.nlm.nih.gov/26447539/) | Cochrane review | Roy G Elbers · Cochrane Database Syst Rev · 2015 · [DOI](https://doi.org/10.1002/14651858.CD010925.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9240814/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Trials to slow progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-to-slow-progression)
 
