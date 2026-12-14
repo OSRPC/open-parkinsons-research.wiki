@@ -20,18 +20,18 @@ The [REM sleep behaviour cohort](https://pubmed.ncbi.nlm.nih.gov/30789229/) foll
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [Why the PPMI cohort was set up](https://pubmed.ncbi.nlm.nih.gov/21930184/) | Cohort design | Parkinson Progression Marker Initiative · Prog Neurobiol · 2011 · [DOI](https://doi.org/10.1016/j.pneurobio.2011.09.005) |
-| [Alpha-synuclein seed amplification in spinal fluid](https://pubmed.ncbi.nlm.nih.gov/37059509/) | Cross-sectional study | Andrew Siderowf · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00109-6) |
-| [Skin biopsy across different synuclein disorders](https://pubmed.ncbi.nlm.nih.gov/38506839/) | Cross-sectional study | Christopher H Gibbons · JAMA · 2024 · [DOI](https://doi.org/10.1001/jama.2024.0792) |
-| [REM sleep behaviour disorder and later diagnoses](https://pubmed.ncbi.nlm.nih.gov/30789229/) | Cohort | Ronald B Postuma · Brain · 2019 · [DOI](https://doi.org/10.1093/brain/awz030) |
+| [Why the PPMI cohort was set up](https://pubmed.ncbi.nlm.nih.gov/21930184/) | Cohort design | Parkinson Progression Marker Initiative · Prog Neurobiol · 2011 · [DOI](https://doi.org/10.1016/j.pneurobio.2011.09.005) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9014725/) |
+| [Alpha-synuclein seed amplification in spinal fluid](https://pubmed.ncbi.nlm.nih.gov/37059509/) | Cross-sectional study | Andrew Siderowf · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00109-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10627170/) |
+| [Skin biopsy across different synuclein disorders](https://pubmed.ncbi.nlm.nih.gov/38506839/) | Cross-sectional study | Christopher H Gibbons · JAMA · 2024 · [DOI](https://doi.org/10.1001/jama.2024.0792) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10955354/) |
+| [REM sleep behaviour disorder and later diagnoses](https://pubmed.ncbi.nlm.nih.gov/30789229/) | Cohort | Ronald B Postuma · Brain · 2019 · [DOI](https://doi.org/10.1093/brain/awz030) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391615/) |
 | [SynNeurGe research criteria](https://pubmed.ncbi.nlm.nih.gov/38267191/) | Proposed framework | Günter U Höglinger · Lancet Neurol · 2024 · [DOI](https://doi.org/10.1016/S1474-4422(23)00404-0) · Correction linked · [38365384](https://pubmed.ncbi.nlm.nih.gov/38365384/) |
 | [A staging system for neuronal alpha-synuclein disease](https://pubmed.ncbi.nlm.nih.gov/38267190/) | Proposed framework | Tanya Simuni · Lancet Neurol · 2024 · [DOI](https://doi.org/10.1016/S1474-4422(23)00405-2) |
 | [The MDS perspective on biological classification](https://pubmed.ncbi.nlm.nih.gov/38093469/) | Society statement | Francisco Cardoso · Mov Disord · 2024 · [DOI](https://doi.org/10.1002/mds.29683) |
 | [Wearable movement data before clinical diagnosis](https://pubmed.ncbi.nlm.nih.gov/37400639/) | Digital cohort | Ann-Kathrin Schalkamp · Nat Med · 2023 · [DOI](https://doi.org/10.1038/s41591-023-02440-2) |
 | [CamPaIGN outcomes after ten years](https://pubmed.ncbi.nlm.nih.gov/23781007/) | Cohort | Caroline H Williams-Gray · J Neurol Neurosurg Psychiatry · 2013 · [DOI](https://doi.org/10.1136/jnnp-2013-305277) |
-| [Prognosis across six European incidence cohorts](https://pubmed.ncbi.nlm.nih.gov/41964342/) | Pooled cohorts | Angus D Macleod · Mov Disord · 2026 · [DOI](https://doi.org/10.1002/mds.70303) |
+| [Prognosis across six European incidence cohorts](https://pubmed.ncbi.nlm.nih.gov/41964342/) | Pooled cohorts | Angus D Macleod · Mov Disord · 2026 · [DOI](https://doi.org/10.1002/mds.70303) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13387983/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/38093469/) for Francisco Cardoso.
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/38093469/) for Francisco Cardoso.
 
 **Next topic** · [Levodopa and motor symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Levodopa-and-motor-symptoms)
 
