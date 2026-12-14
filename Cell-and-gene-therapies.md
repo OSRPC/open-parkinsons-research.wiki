@@ -27,14 +27,14 @@ A historical [sham-controlled transplant study](https://pubmed.ncbi.nlm.nih.gov/
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
 | [Early transplantation research using embryonic dopamine neurons](https://pubmed.ncbi.nlm.nih.gov/11236774/) | Sham-controlled trial | C R Freed · N Engl J Med · 2001 · [DOI](https://doi.org/10.1056/NEJM200103083441002) |
-| [Bemdaneprocel cell transplant study](https://pubmed.ncbi.nlm.nih.gov/40240592/) | Phase 1 trial | V Tabar · Nature · 2025 · [DOI](https://doi.org/10.1038/s41586-025-08845-y) |
-| [Kyoto study of induced pluripotent stem cell derivatives](https://pubmed.ncbi.nlm.nih.gov/40240591/) | Phase 1/2 trial | Nobukatsu Sawamoto · Nature · 2025 · [DOI](https://doi.org/10.1038/s41586-025-08700-0) |
-| [Open-label study of embryonic stem cell derivatives](https://pubmed.ncbi.nlm.nih.gov/42426223/) | Phase 1/2 trial | G Paul · Nat Med · 2026 · [DOI](https://doi.org/10.1038/s41591-026-04525-0) |
+| [Bemdaneprocel cell transplant study](https://pubmed.ncbi.nlm.nih.gov/40240592/) | Phase 1 trial | V Tabar · Nature · 2025 · [DOI](https://doi.org/10.1038/s41586-025-08845-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12095069/) |
+| [Kyoto study of induced pluripotent stem cell derivatives](https://pubmed.ncbi.nlm.nih.gov/40240591/) | Phase 1/2 trial | Nobukatsu Sawamoto · Nature · 2025 · [DOI](https://doi.org/10.1038/s41586-025-08700-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12095070/) |
+| [Open-label study of embryonic stem cell derivatives](https://pubmed.ncbi.nlm.nih.gov/42426223/) | Phase 1/2 trial | G Paul · Nat Med · 2026 · [DOI](https://doi.org/10.1038/s41591-026-04525-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13577911/) |
 | [AAV2-GAD gene therapy in advanced disease](https://pubmed.ncbi.nlm.nih.gov/21419704/) | Sham-controlled trial | Peter A LeWitt · Lancet Neurol · 2011 · [DOI](https://doi.org/10.1016/S1474-4422(11)70039-4) |
-| [GDNF protein delivery and clinical versus imaging outcomes](https://pubmed.ncbi.nlm.nih.gov/30808022/) | Randomised trial | Alan Whone · Brain · 2019 · [DOI](https://doi.org/10.1093/brain/awz023) |
+| [GDNF protein delivery and clinical versus imaging outcomes](https://pubmed.ncbi.nlm.nih.gov/30808022/) | Randomised trial | Alan Whone · Brain · 2019 · [DOI](https://doi.org/10.1093/brain/awz023) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391602/) |
 | [Dual-target gene therapy](https://pubmed.ncbi.nlm.nih.gov/42271071/) | Phase 1 trial | Mengyue Niu · Nat Med · 2026 · [DOI](https://doi.org/10.1038/s41591-026-04436-0) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/42271071/) for Mengyue Niu.
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/42271071/) for Mengyue Niu.
 
 **Next topic** · [Parkinson disease and diagnosis](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-diagnosis)
 
