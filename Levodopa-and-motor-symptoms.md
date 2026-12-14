@@ -22,18 +22,18 @@ The [LEAP trial](https://pubmed.ncbi.nlm.nih.gov/30673543/) gave both groups lev
 
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
-| [AAN guidance on early motor symptoms](https://pubmed.ncbi.nlm.nih.gov/34782410/) | Practice guideline | Tamara Pringsheim · Neurology · 2021 · [DOI](https://doi.org/10.1212/WNL.0000000000012868) |
+| [AAN guidance on early motor symptoms](https://pubmed.ncbi.nlm.nih.gov/34782410/) | Practice guideline | Tamara Pringsheim · Neurology · 2021 · [DOI](https://doi.org/10.1212/WNL.0000000000012868) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8672433/) |
 | [Movement Disorder Society review of motor treatments](https://pubmed.ncbi.nlm.nih.gov/29570866/) | Evidence review | Susan H Fox · Mov Disord · 2018 · [DOI](https://doi.org/10.1002/mds.27372) · Correction linked · [30578695](https://pubmed.ncbi.nlm.nih.gov/30578695/) |
-| [Updated evidence on motor fluctuations](https://pubmed.ncbi.nlm.nih.gov/40055961/) | Evidence review | Rob M A de Bie · Mov Disord · 2025 · [DOI](https://doi.org/10.1002/mds.30162) |
+| [Updated evidence on motor fluctuations](https://pubmed.ncbi.nlm.nih.gov/40055961/) | Evidence review | Rob M A de Bie · Mov Disord · 2025 · [DOI](https://doi.org/10.1002/mds.30162) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12089898/) |
 | [ELLDOPA and the interpretation of symptoms and scans](https://pubmed.ncbi.nlm.nih.gov/15590952/) | Randomised trial | Stanley Fahn · N Engl J Med · 2004 · [DOI](https://doi.org/10.1056/NEJMoa033447) |
 | [LEAP and the timing of levodopa](https://pubmed.ncbi.nlm.nih.gov/30673543/) | Randomised trial | Constant V M Verschuur · N Engl J Med · 2019 · [DOI](https://doi.org/10.1056/NEJMoa1809983) |
 | [LEAP after five years, same original study](https://pubmed.ncbi.nlm.nih.gov/38644623/) | Trial follow-up | Henrieke L Frequin · Mov Disord · 2024 · [DOI](https://doi.org/10.1002/mds.29796) |
 | [PD MED and the choice of initial drug class](https://pubmed.ncbi.nlm.nih.gov/24928805/) | Randomised trial | PD Med Collaborative Group · Lancet · 2014 · [DOI](https://doi.org/10.1016/S0140-6736(14)60683-8) · Correction linked · [see record](https://pubmed.ncbi.nlm.nih.gov/24928805/) |
 | [Extended versus immediate release of carbidopa and levodopa](https://pubmed.ncbi.nlm.nih.gov/23485610/) | Randomised trial | Robert A Hauser · Lancet Neurol · 2013 · [DOI](https://doi.org/10.1016/S1474-4422(13)70025-5) |
 | [Opicapone for end-of-dose fluctuations](https://pubmed.ncbi.nlm.nih.gov/26725544/) | Randomised trial | Joaquim J Ferreira · Lancet Neurol · 2016 · [DOI](https://doi.org/10.1016/S1474-4422(15)00336-1) |
-| [EASE LID and involuntary movements during levodopa treatment](https://pubmed.ncbi.nlm.nih.gov/28604926/) | Randomised trial | Rajesh Pahwa · JAMA Neurol · 2017 · [DOI](https://doi.org/10.1001/jamaneurol.2017.0943) |
+| [EASE LID and involuntary movements during levodopa treatment](https://pubmed.ncbi.nlm.nih.gov/28604926/) | Randomised trial | Rajesh Pahwa · JAMA Neurol · 2017 · [DOI](https://doi.org/10.1001/jamaneurol.2017.0943) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710325/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Infusions and surgery](https://github.com/OSRPC/open-parkinsons-research/wiki/Infusions-and-surgery)
 
