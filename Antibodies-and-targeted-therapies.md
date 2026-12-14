@@ -27,12 +27,12 @@ An [uncontrolled ambroxol study](https://pubmed.ncbi.nlm.nih.gov/31930374/) expl
 | [PASADENA and prasinezumab](https://pubmed.ncbi.nlm.nih.gov/35921451/) | Phase 2 trial | Gennaro Pagano · N Engl J Med · 2022 · [DOI](https://doi.org/10.1056/NEJMoa2202867) |
 | [PADOVA and time to confirmed motor progression](https://pubmed.ncbi.nlm.nih.gov/42208564/) | Phase 2b trial | Tania Nikolcheva · Lancet · 2026 · [DOI](https://doi.org/10.1016/S0140-6736(26)00865-2) · Correction linked · [42392102](https://pubmed.ncbi.nlm.nih.gov/42392102/) |
 | [SPARK and cinpanemab](https://pubmed.ncbi.nlm.nih.gov/35921450/) | Phase 2 trial | Anthony E Lang · N Engl J Med · 2022 · [DOI](https://doi.org/10.1056/NEJMoa2203395) |
-| [UB-312 and the immune response to alpha-synuclein](https://pubmed.ncbi.nlm.nih.gov/38902546/) | Early trial | Pepijn Eijsvogel · Nat Med · 2024 · [DOI](https://doi.org/10.1038/s41591-024-03101-8) |
-| [Ambroxol and biological measurements](https://pubmed.ncbi.nlm.nih.gov/31930374/) | Uncontrolled trial | Stephen Mullin · JAMA Neurol · 2020 · [DOI](https://doi.org/10.1001/jamaneurol.2019.4611) |
-| [Ambroxol and cognition in Parkinson’s dementia](https://pubmed.ncbi.nlm.nih.gov/40587145/) | Randomised trial | Carolina R A Silveira · JAMA Neurol · 2025 · [DOI](https://doi.org/10.1001/jamaneurol.2025.1687) |
+| [UB-312 and the immune response to alpha-synuclein](https://pubmed.ncbi.nlm.nih.gov/38902546/) | Early trial | Pepijn Eijsvogel · Nat Med · 2024 · [DOI](https://doi.org/10.1038/s41591-024-03101-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11405261/) |
+| [Ambroxol and biological measurements](https://pubmed.ncbi.nlm.nih.gov/31930374/) | Uncontrolled trial | Stephen Mullin · JAMA Neurol · 2020 · [DOI](https://doi.org/10.1001/jamaneurol.2019.4611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6990847/) |
+| [Ambroxol and cognition in Parkinson’s dementia](https://pubmed.ncbi.nlm.nih.gov/40587145/) | Randomised trial | Carolina R A Silveira · JAMA Neurol · 2025 · [DOI](https://doi.org/10.1001/jamaneurol.2025.1687) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12210149/) |
 | [MOVES-PD and venglustat in GBA1-associated disease](https://pubmed.ncbi.nlm.nih.gov/37479372/) | Randomised trial | Nir Giladi · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00205-3) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Cell and gene therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-and-gene-therapies)
 
