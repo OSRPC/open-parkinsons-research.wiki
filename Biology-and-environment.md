@@ -24,16 +24,16 @@ The [UK electronic-record study](https://pubmed.ncbi.nlm.nih.gov/42768726/) emul
 | --- | --- | --- |
 | [Alpha-synuclein in Lewy bodies](https://pubmed.ncbi.nlm.nih.gov/9278044/) | Pathology report | M G Spillantini · Nature · 1997 · [DOI](https://doi.org/10.1038/42166) |
 | [Mitochondrial complex I and Parkinson’s](https://pubmed.ncbi.nlm.nih.gov/2566813/) | Laboratory report | A H Schapira · Lancet · 1989 · [DOI](https://doi.org/10.1016/s0140-6736(89)92366-0) |
-| [LRRK2 and Rab proteins](https://pubmed.ncbi.nlm.nih.gov/26824392/) | Laboratory study | Martin Steger · Elife · 2016 · [DOI](https://doi.org/10.7554/eLife.12813) |
-| [Gut microbes, movement and inflammation in mice](https://pubmed.ncbi.nlm.nih.gov/27912057/) | Mouse model | Timothy R Sampson · Cell · 2016 · [DOI](https://doi.org/10.1016/j.cell.2016.11.018) |
-| [Which dopamine neurons appear most vulnerable?](https://pubmed.ncbi.nlm.nih.gov/35513515/) | Human tissue | Tushar Kamath · Nat Neurosci · 2022 · [DOI](https://doi.org/10.1038/s41593-022-01061-1) |
-| [T-cell recognition of alpha-synuclein](https://pubmed.ncbi.nlm.nih.gov/28636593/) | Human immunology | David Sulzer · Nature · 2017 · [DOI](https://doi.org/10.1038/nature22815) |
+| [LRRK2 and Rab proteins](https://pubmed.ncbi.nlm.nih.gov/26824392/) | Laboratory study | Martin Steger · Elife · 2016 · [DOI](https://doi.org/10.7554/eLife.12813) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4769169/) |
+| [Gut microbes, movement and inflammation in mice](https://pubmed.ncbi.nlm.nih.gov/27912057/) | Mouse model | Timothy R Sampson · Cell · 2016 · [DOI](https://doi.org/10.1016/j.cell.2016.11.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5718049/) |
+| [Which dopamine neurons appear most vulnerable?](https://pubmed.ncbi.nlm.nih.gov/35513515/) | Human tissue | Tushar Kamath · Nat Neurosci · 2022 · [DOI](https://doi.org/10.1038/s41593-022-01061-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9076534/) |
+| [T-cell recognition of alpha-synuclein](https://pubmed.ncbi.nlm.nih.gov/28636593/) | Human immunology | David Sulzer · Nature · 2017 · [DOI](https://doi.org/10.1038/nature22815) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5626019/) · Correction linked · [28905919](https://pubmed.ncbi.nlm.nih.gov/28905919/) |
 | [How strong are environmental associations?](https://pubmed.ncbi.nlm.nih.gov/26739246/) | Umbrella review | Vanesa Bellou · Parkinsonism Relat Disord · 2016 · [DOI](https://doi.org/10.1016/j.parkreldis.2015.12.008) |
-| [Pesticide exposure, rotenone and paraquat](https://pubmed.ncbi.nlm.nih.gov/21269927/) | Case-control study | Caroline M Tanner · Environ Health Perspect · 2011 · [DOI](https://doi.org/10.1289/ehp.1002839) |
-| [Water contamination and later diagnoses at Camp Lejeune](https://pubmed.ncbi.nlm.nih.gov/37184848/) | Cohort | Samuel M Goldman · JAMA Neurol · 2023 · [DOI](https://doi.org/10.1001/jamaneurol.2023.1168) |
+| [Pesticide exposure, rotenone and paraquat](https://pubmed.ncbi.nlm.nih.gov/21269927/) | Case-control study | Caroline M Tanner · Environ Health Perspect · 2011 · [DOI](https://doi.org/10.1289/ehp.1002839) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3114824/) |
+| [Water contamination and later diagnoses at Camp Lejeune](https://pubmed.ncbi.nlm.nih.gov/37184848/) | Cohort | Samuel M Goldman · JAMA Neurol · 2023 · [DOI](https://doi.org/10.1001/jamaneurol.2023.1168) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10186205/) |
 | [UDCA exposure and risk in a UK observational analysis](https://pubmed.ncbi.nlm.nih.gov/42768726/) | Health records | Chengsheng Ju · Mov Disord · 2026 · [DOI](https://doi.org/10.1002/mds.70535) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/9278044/) for M G Spillantini. [Record only](https://pubmed.ncbi.nlm.nih.gov/2566813/) for A H Schapira.
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. [Record only](https://pubmed.ncbi.nlm.nih.gov/9278044/) for M G Spillantini. [Record only](https://pubmed.ncbi.nlm.nih.gov/2566813/) for A H Schapira.
 
 **Next topic** · [Biomarkers and progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-progression)
 
