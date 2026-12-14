@@ -21,15 +21,15 @@ The [international survey of testing and counselling](https://pubmed.ncbi.nlm.ni
 | [A change in the alpha-synuclein gene in affected families](https://pubmed.ncbi.nlm.nih.gov/9197268/) | Family genetics | M H Polymeropoulos · Science · 1997 · [DOI](https://doi.org/10.1126/science.276.5321.2045) |
 | [PRKN and juvenile parkinsonism](https://pubmed.ncbi.nlm.nih.gov/9560156/) | Family genetics | T Kitada · Nature · 1998 · [DOI](https://doi.org/10.1038/33416) |
 | [The PARK8 gene and inherited parkinsonism](https://pubmed.ncbi.nlm.nih.gov/15541308/) | Family genetics | Coro Paisán-Ruíz · Neuron · 2004 · [DOI](https://doi.org/10.1016/j.neuron.2004.10.023) |
-| [Glucocerebrosidase variants across multiple centres](https://pubmed.ncbi.nlm.nih.gov/19846850/) | Genetic association | E Sidransky · N Engl J Med · 2009 · [DOI](https://doi.org/10.1056/NEJMoa0901281) |
-| [Combining genome-wide association studies](https://pubmed.ncbi.nlm.nih.gov/31701892/) | Genetic meta-analysis | Mike A Nalls · Lancet Neurol · 2019 · [DOI](https://doi.org/10.1016/S1474-4422(19)30320-5) |
-| [A multi-ancestry search for genetic associations](https://pubmed.ncbi.nlm.nih.gov/38155330/) | Genetic meta-analysis | Jonggeol Jeffrey Kim · Nat Genet · 2024 · [DOI](https://doi.org/10.1038/s41588-023-01584-8) |
-| [African and African-admixed populations](https://pubmed.ncbi.nlm.nih.gov/37633302/) | Genetic association | Mie Rizig · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00283-1) |
+| [Glucocerebrosidase variants across multiple centres](https://pubmed.ncbi.nlm.nih.gov/19846850/) | Genetic association | E Sidransky · N Engl J Med · 2009 · [DOI](https://doi.org/10.1056/NEJMoa0901281) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2856322/) |
+| [Combining genome-wide association studies](https://pubmed.ncbi.nlm.nih.gov/31701892/) | Genetic meta-analysis | Mike A Nalls · Lancet Neurol · 2019 · [DOI](https://doi.org/10.1016/S1474-4422(19)30320-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8422160/) |
+| [A multi-ancestry search for genetic associations](https://pubmed.ncbi.nlm.nih.gov/38155330/) | Genetic meta-analysis | Jonggeol Jeffrey Kim · Nat Genet · 2024 · [DOI](https://doi.org/10.1038/s41588-023-01584-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10786718/) |
+| [African and African-admixed populations](https://pubmed.ncbi.nlm.nih.gov/37633302/) | Genetic association | Mie Rizig · Lancet Neurol · 2023 · [DOI](https://doi.org/10.1016/S1474-4422(23)00283-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10593199/) |
 | [Parkinson’s risk loci in East Asian populations](https://pubmed.ncbi.nlm.nih.gov/28011712/) | Genetic association | Jia Nee Foo · Hum Mol Genet · 2017 · [DOI](https://doi.org/10.1093/hmg/ddw379) |
-| [Genetic architecture in Latino populations](https://pubmed.ncbi.nlm.nih.gov/34227697/) | Genetic association | Douglas P Loesch · Ann Neurol · 2021 · [DOI](https://doi.org/10.1002/ana.26153) |
-| [Access to genetic testing and counselling across countries](https://pubmed.ncbi.nlm.nih.gov/37310233/) | Survey | Rachel Saunders-Pullman · Mov Disord · 2023 · [DOI](https://doi.org/10.1002/mds.29442) |
+| [Genetic architecture in Latino populations](https://pubmed.ncbi.nlm.nih.gov/34227697/) | Genetic association | Douglas P Loesch · Ann Neurol · 2021 · [DOI](https://doi.org/10.1002/ana.26153) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8457043/) |
+| [Access to genetic testing and counselling across countries](https://pubmed.ncbi.nlm.nih.gov/37310233/) | Survey | Rachel Saunders-Pullman · Mov Disord · 2023 · [DOI](https://doi.org/10.1002/mds.29442) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10461455/) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Biology and environment](https://github.com/OSRPC/open-parkinsons-research/wiki/Biology-and-environment)
 
