@@ -25,17 +25,17 @@ The [outpatient palliative care trial](https://pubmed.ncbi.nlm.nih.gov/32040141/
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
 | [What changes in communication mean in everyday life](https://pubmed.ncbi.nlm.nih.gov/16540492/) | Interviews | Nick Miller · Age Ageing · 2006 · [DOI](https://doi.org/10.1093/ageing/afj053) |
-| [PD COMM and the impact of voice problems](https://pubmed.ncbi.nlm.nih.gov/38986549/) | Randomised trial | Catherine M Sackley · BMJ · 2024 · [DOI](https://doi.org/10.1136/bmj-2023-078341) |
-| [Expiratory muscle training and swallowing](https://pubmed.ncbi.nlm.nih.gov/21098406/) | Sham-controlled trial | M S Troche · Neurology · 2010 · [DOI](https://doi.org/10.1212/WNL.0b013e3181fef115) |
+| [PD COMM and the impact of voice problems](https://pubmed.ncbi.nlm.nih.gov/38986549/) | Randomised trial | Catherine M Sackley · BMJ · 2024 · [DOI](https://doi.org/10.1136/bmj-2023-078341) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11232530/) |
+| [Expiratory muscle training and swallowing](https://pubmed.ncbi.nlm.nih.gov/21098406/) | Sham-controlled trial | M S Troche · Neurology · 2010 · [DOI](https://doi.org/10.1212/WNL.0b013e3181fef115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2995389/) |
 | [Swallowing rehabilitation and the certainty of evidence](https://pubmed.ncbi.nlm.nih.gov/41562412/) | Cochrane review | Irene Battel · Cochrane Database Syst Rev · 2026 · [DOI](https://doi.org/10.1002/14651858.CD015816.pub2) |
 | [Malnutrition and nutritional risk](https://pubmed.ncbi.nlm.nih.gov/34238139/) | Systematic review | Ji Fu · Nutr Neurosci · 2022 · [DOI](https://doi.org/10.1080/1028415X.2021.1948655) |
 | [Occupational therapy and everyday activities at home](https://pubmed.ncbi.nlm.nih.gov/24726066/) | Randomised trial | Ingrid H W M Sturkenboom · Lancet Neurol · 2014 · [DOI](https://doi.org/10.1016/S1474-4422(14)70055-9) · Correction linked · [27302052](https://pubmed.ncbi.nlm.nih.gov/27302052/) · [28304281](https://pubmed.ncbi.nlm.nih.gov/28304281/) |
-| [Outpatient palliative care, quality of life and caregiver burden](https://pubmed.ncbi.nlm.nih.gov/32040141/) | Randomised trial | Benzi M Kluger · JAMA Neurol · 2020 · [DOI](https://doi.org/10.1001/jamaneurol.2019.4992) |
+| [Outpatient palliative care, quality of life and caregiver burden](https://pubmed.ncbi.nlm.nih.gov/32040141/) | Randomised trial | Benzi M Kluger · JAMA Neurol · 2020 · [DOI](https://doi.org/10.1001/jamaneurol.2019.4992) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7042842/) |
 | [Factors associated with caregiver burden](https://pubmed.ncbi.nlm.nih.gov/41330214/) | Meta-analysis | Wilfred Wing Fung Sin · Int J Nurs Stud · 2026 · [DOI](https://doi.org/10.1016/j.ijnurstu.2025.105299) |
 | [Coordinating care across disciplines](https://pubmed.ncbi.nlm.nih.gov/32598094/) | Systematic review | Roopa Rajan · Mov Disord · 2020 · [DOI](https://doi.org/10.1002/mds.28097) |
 | [Care priorities from patients, care partners and professionals](https://pubmed.ncbi.nlm.nih.gov/40126869/) | Descriptive study | Nancy Dudley · J Hosp Palliat Nurs · 2025 · [DOI](https://doi.org/10.1097/NJH.0000000000001128) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Nonmotor symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Nonmotor-symptoms)
 
