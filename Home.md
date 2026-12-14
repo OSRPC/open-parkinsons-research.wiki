@@ -13,6 +13,8 @@
 | Why Parkinson’s develops and how it is studied | [Genetics and ancestry](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetics-and-ancestry) · [Biology and environment](https://github.com/OSRPC/open-parkinsons-research/wiki/Biology-and-environment) · [Biomarkers and progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-progression) |
 | Who is represented in the research | [Global burden and access](https://github.com/OSRPC/open-parkinsons-research/wiki/Global-burden-and-access) · [International resources](https://github.com/OSRPC/open-parkinsons-research/wiki/International-resources) |
 
+**Read original articles** · [60 PubMed Central links](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers) · [English · Italiano · Español](https://github.com/OSRPC/open-parkinsons-research/blob/main/wiki/Home.md)
+
 ### Three studies to start with
 
 - **[Can people feel a difference when they speak?](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-PD-COMM)** PD COMM asked people how their voice affected their lives.
@@ -24,6 +26,8 @@
 [Search the CSV catalogue](https://github.com/OSRPC/open-parkinsons-research/blob/main/evidence/bibliography.csv) · [Methods and publication notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) · [Research data](https://github.com/OSRPC/open-parkinsons-research/blob/main/RESOURCES.md) · [Suggest a study or correction](https://github.com/OSRPC/open-parkinsons-research/issues/new/choose)
 
 **In italiano** · [Scegli una delle dodici domande](https://github.com/OSRPC/open-parkinsons-research/wiki/In-italiano) e leggi la sintesi in italiano. Puoi segnalare fonti e correzioni per iscritto.
+
+**En español** · Consulta la [guía multilingüe](https://github.com/OSRPC/open-parkinsons-research/blob/main/wiki/Home.md) o busca artículos en el [directorio de textos completos](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers).
 
 **14 December 2026 · Selected bibliography · Drafts.** This collection is incomplete. AI-assisted writing and source checks await independent scientific, community and translation reviews. It is for education. Please discuss personal care with a qualified professional and keep health information out of public posts.
 
