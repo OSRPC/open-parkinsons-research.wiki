@@ -25,16 +25,16 @@ In the [crossover pilot](https://pubmed.ncbi.nlm.nih.gov/39160351/), four men ea
 | What to read | Evidence type | Lead author or group, journal and year |
 | --- | --- | --- |
 | [Continuous subcutaneous foslevodopa and foscarbidopa](https://pubmed.ncbi.nlm.nih.gov/36402160/) | Randomised trial | Michael J Soileau · Lancet Neurol · 2022 · [DOI](https://doi.org/10.1016/S1474-4422(22)00400-8) · Correction linked · [36804096](https://pubmed.ncbi.nlm.nih.gov/36804096/) |
-| [Levodopa and carbidopa intestinal gel](https://pubmed.ncbi.nlm.nih.gov/24361112/) | Randomised trial | C Warren Olanow · Lancet Neurol · 2014 · [DOI](https://doi.org/10.1016/S1474-4422(13)70293-X) |
+| [Levodopa and carbidopa intestinal gel](https://pubmed.ncbi.nlm.nih.gov/24361112/) | Randomised trial | C Warren Olanow · Lancet Neurol · 2014 · [DOI](https://doi.org/10.1016/S1474-4422(13)70293-X) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4643396/) · Correction linked · [see record](https://pubmed.ncbi.nlm.nih.gov/24361112/) |
 | [TOLEDO and daily off time with apomorphine infusion](https://pubmed.ncbi.nlm.nih.gov/30055903/) | Randomised trial | Regina Katzenschlager · Lancet Neurol · 2018 · [DOI](https://doi.org/10.1016/S1474-4422(18)30239-4) |
 | [Brain stimulation compared with medical management](https://pubmed.ncbi.nlm.nih.gov/16943402/) | Randomised trial | Günther Deuschl · N Engl J Med · 2006 · [DOI](https://doi.org/10.1056/NEJMoa060281) · Correction linked · [see record](https://pubmed.ncbi.nlm.nih.gov/16943402/) |
 | [EARLYSTIM and quality of life with early motor complications](https://pubmed.ncbi.nlm.nih.gov/23406026/) | Randomised trial | W M M Schuepbach · N Engl J Med · 2013 · [DOI](https://doi.org/10.1056/NEJMoa1205158) |
 | [Comparing two targets for deep brain stimulation](https://pubmed.ncbi.nlm.nih.gov/20519680/) | Randomised trial | Kenneth A Follett · N Engl J Med · 2010 · [DOI](https://doi.org/10.1056/NEJMoa0907083) |
-| [Personalised adaptive versus continuous stimulation](https://pubmed.ncbi.nlm.nih.gov/39160351/) | Crossover pilot | Carina R Oehrn · Nat Med · 2024 · [DOI](https://doi.org/10.1038/s41591-024-03196-z) |
-| [Longer follow-up with adaptive brain stimulation](https://pubmed.ncbi.nlm.nih.gov/40982287/) | Nonrandomised trial | Helen M Bronte-Stewart · JAMA Neurol · 2025 · [DOI](https://doi.org/10.1001/jamaneurol.2025.2781) |
+| [Personalised adaptive versus continuous stimulation](https://pubmed.ncbi.nlm.nih.gov/39160351/) | Crossover pilot | Carina R Oehrn · Nat Med · 2024 · [DOI](https://doi.org/10.1038/s41591-024-03196-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11826929/) |
+| [Longer follow-up with adaptive brain stimulation](https://pubmed.ncbi.nlm.nih.gov/40982287/) | Nonrandomised trial | Helen M Bronte-Stewart · JAMA Neurol · 2025 · [DOI](https://doi.org/10.1001/jamaneurol.2025.2781) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12455485/) |
 | [Focused ultrasound and a three-month definition of response](https://pubmed.ncbi.nlm.nih.gov/36812432/) | Sham-controlled trial | Vibhor Krishna · N Engl J Med · 2023 · [DOI](https://doi.org/10.1056/NEJMoa2202721) |
 
-The reading labels link to the original records. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
+Reading labels open PubMed. PMC links open archived manuscripts or articles. See [source checks and notices](https://github.com/OSRPC/open-parkinsons-research/wiki/Methods-and-corrections) for limits. 
 
 **Next topic** · [Exercise and falls](https://github.com/OSRPC/open-parkinsons-research/wiki/Exercise-and-falls)
 
