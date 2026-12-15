@@ -4,9 +4,18 @@
 
 **[127 publications](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 trial summaries](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [In italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/In-italiano) · [International resources](https://github.com/OSRPC/open-parkinsons-research/wiki/International-resources)**
 
+### [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
+
+**[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español)**
+
+Does Parkinson’s run in families? Explore [what a child can inherit](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history), [eight genes](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#browse-by-gene) and [what a genetic report can tell you](https://github.com/OSRPC/open-parkinsons-research/wiki/Understanding-genetic-test-results). The 15 articles include a [glossary](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetics-glossary) and [three studies explained with numbers](https://github.com/OSRPC/open-parkinsons-research/wiki/Reading-Parkinson-genetics-studies). These educational drafts await independent review. Please keep genetic reports and family histories private.
+
+### Explore the Wiki
+
 | I want to understand… | Start here |
 | --- | --- |
 | What a diagnosis means | [Parkinson disease and diagnosis](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-diagnosis) · [Glossary](https://github.com/OSRPC/open-parkinsons-research/wiki/Glossary) |
+| What genetics can tell a family | [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics) · [Testing and counselling](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling) · [Polygenic risk and ancestry](https://github.com/OSRPC/open-parkinsons-research/wiki/Polygenic-risk-and-ancestry) |
 | How symptoms affect everyday life | [Communication and care](https://github.com/OSRPC/open-parkinsons-research/wiki/Communication-and-care) · [Exercise and falls](https://github.com/OSRPC/open-parkinsons-research/wiki/Exercise-and-falls) · [Nonmotor symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Nonmotor-symptoms) |
 | What treatment studies measured | [Levodopa and motor symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Levodopa-and-motor-symptoms) · [Infusions and surgery](https://github.com/OSRPC/open-parkinsons-research/wiki/Infusions-and-surgery) |
 | Whether a therapy might change progression | [Trials to slow progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-to-slow-progression) · [Antibodies and targeted therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Antibodies-and-targeted-therapies) · [Cell and gene therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-and-gene-therapies) |
@@ -29,6 +38,6 @@
 
 **En español** · Consulta la [guía multilingüe](https://github.com/OSRPC/open-parkinsons-research/blob/main/wiki/Home.md) o busca artículos en el [directorio de textos completos](https://github.com/OSRPC/open-parkinsons-research/wiki/Read-the-papers).
 
-**14 December 2026 · Selected bibliography · Drafts.** This collection is incomplete. AI-assisted writing and source checks await independent scientific, community and translation reviews. It is for education. Please discuss personal care with a qualified professional and keep health information out of public posts.
+**15 December 2026 · Selected bibliography · Drafts.** This collection is incomplete. AI-assisted writing and source checks await independent scientific, community and translation reviews. It is for education. Please discuss personal care with a qualified professional and keep health information out of public posts.
 
 [Review policy](https://github.com/OSRPC/open-parkinsons-research/blob/main/docs/EVIDENCE_POLICY.md) · [Contribute](https://github.com/OSRPC/open-parkinsons-research/blob/main/CONTRIBUTING.md) · [CC BY 4.0 for original text](https://github.com/OSRPC/open-parkinsons-research/blob/main/LICENSE.md)
