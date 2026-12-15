@@ -23,6 +23,7 @@ Si un artículo se abre en inglés, elige **Español** al inicio de la página.
 | How can daily activities get easier? | [Movement, communication and swallowing](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#english) |
 | Could onset be delayed? | [Prevention research](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#english) |
 | What would count as a breakthrough? | [Experimental therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#english) · [Cell replacement and gene therapy](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-replacement-and-gene-therapy#english) |
+| Which strategies are being tested for a cure? | [Research toward a cure](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure#english) · [Trials in progress](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-in-progress#english) |
 
 ### Follow a question from the gene to the clinic
 
@@ -56,6 +57,7 @@ Se una voce si apre in inglese, scegli **Italiano** in alto nella pagina.
 | Come facilitare le attività quotidiane? | [Movimento, comunicazione e deglutizione](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#italiano) |
 | È possibile ritardare l’esordio? | [Ricerca sulla prevenzione](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#italiano) |
 | Come riconoscere un progresso terapeutico? | [Terapie sperimentali](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#italiano) · [Sostituzione cellulare e terapia genica](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-replacement-and-gene-therapy#italiano) |
+| Quali strategie si studiano per trovare una cura? | [Ricerca verso una cura](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure#italiano) · [Studi in corso](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-in-progress#italiano) |
 
 ### Dal gene alla clinica
 
@@ -89,6 +91,7 @@ Si un artículo se abre en inglés, elige **Español** al inicio de la página.
 | ¿Cómo facilitar las actividades diarias? | [Movimiento, comunicación y deglución](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#español) |
 | ¿Se puede retrasar la aparición de la enfermedad? | [Investigación sobre prevención](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#español) |
 | ¿Cómo reconocer un avance terapéutico? | [Tratamientos experimentales](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#español) · [Reemplazo celular y terapia génica](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-replacement-and-gene-therapy#español) |
+| ¿Qué estrategias se investigan para encontrar una cura? | [Investigación para encontrar una cura](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure#español) · [Ensayos en curso](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-in-progress#español) |
 
 ### Del gen a la clínica
 
