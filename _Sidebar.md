@@ -7,6 +7,17 @@
 - [Research on progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-to-slow-progression)
 - [Reading a paper](https://github.com/OSRPC/open-parkinsons-research/wiki/Glossary)
 
+### [Encyclopedia](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia)
+
+**[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#español)**
+
+- [Causes](https://github.com/OSRPC/open-parkinsons-research/wiki/Causes-and-risk-factors#english) · [Brain biology](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#english)
+- [Movement](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#english) · [Other symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#english)
+- [Diagnosis](https://github.com/OSRPC/open-parkinsons-research/wiki/Clinical-diagnosis#english) · [Tests](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-tests#english)
+- [Medicines](https://github.com/OSRPC/open-parkinsons-research/wiki/Medicines-and-motor-fluctuations#english) · [Pumps and DBS](https://github.com/OSRPC/open-parkinsons-research/wiki/Pumps-and-deep-brain-stimulation#english)
+- [Rehabilitation](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#english) · [Prevention](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#english)
+- [Experimental therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#english) · [Cells and genes](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-replacement-and-gene-therapy#english)
+
 ### [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
 
 [English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español)
