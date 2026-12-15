@@ -1,5 +1,8 @@
 **[English](#english) · [Italiano](#italiano) · [Español](#español)** · [Sources / Fonti / Fuentes](#sources) · [Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki/Home)
 
+Se una voce si apre in inglese, scegli **Italiano** in alto nella pagina.  
+Si un artículo se abre en inglés, elige **Español** al inicio de la página.
+
 ## English
 
 **Parkinson encyclopedia** · [Wiki](https://github.com/OSRPC/open-parkinsons-research/wiki/Home)
@@ -41,6 +44,8 @@ La **malattia di Parkinson** è una patologia progressiva del sistema nervoso. P
 
 ### Da quale domanda partire?
 
+Se una voce si apre in inglese, scegli **Italiano** in alto nella pagina.
+
 | Che cosa vuoi capire? | Voci da leggere |
 | --- | --- |
 | Il Parkinson può essere ereditario? | [Genetica](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Ereditarietà](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#italiano) · [Test genetici](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#italiano) |
@@ -71,6 +76,8 @@ Per proporre una correzione, indica la voce, la sezione e una fonte pubblica. Ma
 La **enfermedad de Parkinson** es un trastorno progresivo del sistema nervioso. Puede afectar al movimiento, el sueño, el pensamiento, el ánimo y funciones como la digestión. La pérdida de neuronas productoras de dopamina ayuda a explicar muchas dificultades motoras. Los síntomas y el ritmo de cambio varían considerablemente. Los tratamientos y la rehabilitación pueden mejorar la vida cotidiana. Por ahora no existe una cura demostrada.
 
 ### ¿Por dónde empezar?
+
+Si un artículo se abre en inglés, elige **Español** al inicio de la página.
 
 | ¿Qué quieres entender? | Artículos para leer |
 | --- | --- |
