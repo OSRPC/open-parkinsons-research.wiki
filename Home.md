@@ -18,6 +18,20 @@ Start with a question. Each of the 12 chapters is available in all three languag
 
 AI-assisted educational drafts. Independent scientific, community and translation reviews pending. [Sources and methods](https://github.com/OSRPC/open-parkinsons-research/blob/main/evidence/encyclopedia.md)
 
+### [Research toward a cure](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure)
+
+**[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure#english) · [Ricerca verso una cura](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure#italiano) · [Investigación para encontrar una cura](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure#español)**
+
+Could a treatment slow Parkinson’s or restore lost function? These 13 chapters explore what researchers tested, which trials fell short and what remains uncertain. No treatment has been established as a cure.
+
+- **How would we know?** [Measuring progression](https://github.com/OSRPC/open-parkinsons-research/wiki/How-to-test-for-slower-progression#english) · [Exercise trials](https://github.com/OSRPC/open-parkinsons-research/wiki/Exercise-and-progression-trials#english)
+- **Can we protect nerve cells?** [Alpha-synuclein](https://github.com/OSRPC/open-parkinsons-research/wiki/Antibodies-and-vaccines-against-alpha-synuclein#english) · [LRRK2](https://github.com/OSRPC/open-parkinsons-research/wiki/LRRK2-inhibitors-and-RNA-therapies#english) · [GBA1](https://github.com/OSRPC/open-parkinsons-research/wiki/GBA1-and-lysosomal-therapies#english) · [Inflammation](https://github.com/OSRPC/open-parkinsons-research/wiki/Inflammation-and-immune-therapies#english)
+- **What else could change the course of disease?** [GLP-1 drugs](https://github.com/OSRPC/open-parkinsons-research/wiki/GLP1-drugs-and-Parkinson-disease#english) · [Gut microbiome](https://github.com/OSRPC/open-parkinsons-research/wiki/Gut-microbiome-trials#english) · [Mitochondria](https://github.com/OSRPC/open-parkinsons-research/wiki/Mitochondria-and-NAD-metabolism#english) · [Iron](https://github.com/OSRPC/open-parkinsons-research/wiki/Oxidative-stress-and-iron#english) · [Calcium channels](https://github.com/OSRPC/open-parkinsons-research/wiki/Calcium-channels-and-neuron-survival#english)
+- **Could lost function return?** [Growth factors and gene delivery](https://github.com/OSRPC/open-parkinsons-research/wiki/Growth-factors-and-gene-delivery#english) · [Dopamine cell transplants](https://github.com/OSRPC/open-parkinsons-research/wiki/Dopamine-cell-transplant-trials#english)
+- **What comes next?** [Seven trials to follow](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-in-progress#english) · [27 study records · CSV](https://github.com/OSRPC/open-parkinsons-research/blob/main/evidence/cure-research.csv) · [Sources and methods](https://github.com/OSRPC/open-parkinsons-research/blob/main/evidence/cure-research.md)
+
+AI-assisted educational drafts. Independent scientific, community and translation reviews pending.
+
 ### [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
 
 **[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español)**
