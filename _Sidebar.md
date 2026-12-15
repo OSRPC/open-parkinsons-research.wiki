@@ -11,6 +11,9 @@
 
 **[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#español)**
 
+Se una voce si apre in inglese, scegli **Italiano** in alto nella pagina.  
+Si un artículo se abre en inglés, elige **Español** al inicio de la página.
+
 - [Causes](https://github.com/OSRPC/open-parkinsons-research/wiki/Causes-and-risk-factors#english) · [Brain biology](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#english)
 - [Movement](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#english) · [Other symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#english)
 - [Diagnosis](https://github.com/OSRPC/open-parkinsons-research/wiki/Clinical-diagnosis#english) · [Tests](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-tests#english)
