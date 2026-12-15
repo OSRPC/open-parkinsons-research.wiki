@@ -4,6 +4,20 @@
 
 **[127 publications](https://github.com/OSRPC/open-parkinsons-research/wiki/Bibliography) · [12 trial summaries](https://github.com/OSRPC/open-parkinsons-research/wiki/Study-guide) · [In italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/In-italiano) · [International resources](https://github.com/OSRPC/open-parkinsons-research/wiki/International-resources)**
 
+### [Parkinson encyclopedia](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia)
+
+**[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#english) · [Enciclopedia del Parkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#italiano) · [Enciclopedia del párkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#español)**
+
+Start with a question. Each of the 12 chapters is available in all three languages with links to the evidence.
+
+- **Why does Parkinson’s develop?** [Causes and risk factors](https://github.com/OSRPC/open-parkinsons-research/wiki/Causes-and-risk-factors#english) · [Brain circuits and cell biology](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#english)
+- **What changes in daily life?** [Movement](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#english) · [Sleep, mood and other symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#english)
+- **How is it diagnosed?** [Clinical assessment](https://github.com/OSRPC/open-parkinsons-research/wiki/Clinical-diagnosis#english) · [Biomarkers and tests](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-tests#english)
+- **What can help?** [Medicines](https://github.com/OSRPC/open-parkinsons-research/wiki/Medicines-and-motor-fluctuations#english) · [Infusion pumps and deep brain stimulation](https://github.com/OSRPC/open-parkinsons-research/wiki/Pumps-and-deep-brain-stimulation#english) · [Rehabilitation](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#english)
+- **What is being tested?** [Prevention](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#english) · [Experimental therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#english) · [Cell and gene therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-replacement-and-gene-therapy#english)
+
+AI-assisted educational drafts. Independent scientific, community and translation reviews pending. [Sources and methods](https://github.com/OSRPC/open-parkinsons-research/blob/main/evidence/encyclopedia.md)
+
 ### [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
 
 **[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español)**
