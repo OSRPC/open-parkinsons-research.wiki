@@ -21,6 +21,13 @@ Si un artículo se abre en inglés, elige **Español** al inicio de la página.
 - [Rehabilitation](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#english) · [Prevention](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#english)
 - [Experimental therapies](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#english) · [Cells and genes](https://github.com/OSRPC/open-parkinsons-research/wiki/Cell-replacement-and-gene-therapy#english)
 
+### [Research toward a cure](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure)
+
+**[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Research-toward-a-cure#español)**
+
+- [Measuring progression](https://github.com/OSRPC/open-parkinsons-research/wiki/How-to-test-for-slower-progression#english) · [Trials in progress](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-in-progress#english)
+- [27 studies · CSV](https://github.com/OSRPC/open-parkinsons-research/blob/main/evidence/cure-research.csv) · [Sources and methods](https://github.com/OSRPC/open-parkinsons-research/blob/main/evidence/cure-research.md)
+
 ### [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
 
 [English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español)
