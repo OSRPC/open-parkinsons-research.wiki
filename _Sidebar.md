@@ -7,6 +7,16 @@
 - [Research on progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Trials-to-slow-progression)
 - [Reading a paper](https://github.com/OSRPC/open-parkinsons-research/wiki/Glossary)
 
+### [Parkinson’s and genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics)
+
+[English](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#english) · [Italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Español](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español)
+
+- [Family history and inheritance](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history)
+- [Browse eight genes](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#browse-by-gene)
+- [Testing](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling) · [Reading results](https://github.com/OSRPC/open-parkinsons-research/wiki/Understanding-genetic-test-results)
+- [Polygenic risk](https://github.com/OSRPC/open-parkinsons-research/wiki/Polygenic-risk-and-ancestry) · [Study examples](https://github.com/OSRPC/open-parkinsons-research/wiki/Reading-Parkinson-genetics-studies)
+- [Genetics glossary](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetics-glossary)
+
 ### Languages and access
 
 - [Sintesi in italiano](https://github.com/OSRPC/open-parkinsons-research/wiki/In-italiano)
