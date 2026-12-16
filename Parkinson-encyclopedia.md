@@ -17,6 +17,7 @@ Si un artículo se abre en inglés, elige **Español** al inicio de la página.
 | --- | --- |
 | Could Parkinson’s run in my family? | [Genetics](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#english) · [Inheritance](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#english) · [Genetic testing](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#english) |
 | Why does it develop? | [Causes and risk factors](https://github.com/OSRPC/open-parkinsons-research/wiki/Causes-and-risk-factors#english) · [Brain circuits and cell biology](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#english) |
+| Can the brain find another way to take a step? | [Neuroplasticity](https://github.com/OSRPC/open-parkinsons-research/wiki/Neuroplasticity#english) |
 | Can poisoning cause parkinsonism? | [Toxic parkinsonism](https://github.com/OSRPC/open-parkinsons-research/wiki/Toxic-parkinsonism#english) |
 | What can change besides a tremor? | [Movement symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#english) · [Sleep, mood and other symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#english) |
 | Why can a step or a sound get stuck? | [Freezing of gait and speech blocks](https://github.com/OSRPC/open-parkinsons-research/wiki/Freezing-of-gait-and-speech-blocks#english) |
@@ -55,6 +56,7 @@ Se una voce si apre in inglese, scegli **Italiano** in alto nella pagina.
 | --- | --- |
 | Il Parkinson può essere ereditario? | [Genetica](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#italiano) · [Ereditarietà](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#italiano) · [Test genetici](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#italiano) |
 | Perché si sviluppa? | [Cause e fattori di rischio](https://github.com/OSRPC/open-parkinsons-research/wiki/Causes-and-risk-factors#italiano) · [Circuiti cerebrali e biologia cellulare](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#italiano) |
+| Il cervello può trovare un altro modo per fare un passo? | [Neuroplasticità](https://github.com/OSRPC/open-parkinsons-research/wiki/Neuroplasticity#italiano) |
 | Un’intossicazione può causare parkinsonismo? | [Parkinsonismo tossico](https://github.com/OSRPC/open-parkinsons-research/wiki/Toxic-parkinsonism#italiano) |
 | Che cosa può cambiare oltre al tremore? | [Sintomi motori](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#italiano) · [Sonno, umore e altri sintomi](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#italiano) |
 | Perché si bloccano un passo o un suono? | [Blocchi della marcia e balbuzie](https://github.com/OSRPC/open-parkinsons-research/wiki/Freezing-of-gait-and-speech-blocks#italiano) |
@@ -93,6 +95,7 @@ Si un artículo se abre en inglés, elige **Español** al inicio de la página.
 | --- | --- |
 | ¿El párkinson puede ser hereditario? | [Genética](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-disease-and-genetics#español) · [Herencia](https://github.com/OSRPC/open-parkinsons-research/wiki/Inheritance-and-family-history#español) · [Pruebas genéticas](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#español) |
 | ¿Por qué aparece? | [Causas y factores de riesgo](https://github.com/OSRPC/open-parkinsons-research/wiki/Causes-and-risk-factors#español) · [Circuitos cerebrales y biología celular](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#español) |
+| ¿Puede el cerebro encontrar otra forma de dar un paso? | [Neuroplasticidad](https://github.com/OSRPC/open-parkinsons-research/wiki/Neuroplasticity#español) |
 | ¿Puede una intoxicación causar parkinsonismo? | [Parkinsonismo tóxico](https://github.com/OSRPC/open-parkinsons-research/wiki/Toxic-parkinsonism#español) |
 | ¿Qué puede cambiar además del temblor? | [Síntomas motores](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#español) · [Sueño, ánimo y otros síntomas](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#español) |
 | ¿Por qué se bloquean un paso o un sonido? | [Bloqueos de la marcha y tartamudez](https://github.com/OSRPC/open-parkinsons-research/wiki/Freezing-of-gait-and-speech-blocks#español) |
