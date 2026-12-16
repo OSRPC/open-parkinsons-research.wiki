@@ -23,7 +23,7 @@ The first study found an association. In the second, the interval includes 1, th
 
 The studies drew on the **same underlying cohort**. Detailed interviews after diagnosis can be affected by recall. Collecting exposure information before disease develops reduces that problem, but a broad “ever used” category can obscure differences in dose. The studies also identified cases differently. A useful next test would combine independent exposure records with specialist assessment in another population.
 
-**Continue** · [What happens inside nerve cells?](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#english) · [How can prevention be tested?](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#english)
+**Continue** · [Toxic parkinsonism](https://github.com/OSRPC/open-parkinsons-research/wiki/Toxic-parkinsonism#english) · [What happens inside nerve cells?](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#english) · [How can prevention be tested?](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#english)
 
 [Parkinson encyclopedia](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -50,7 +50,7 @@ Il primo studio ha rilevato un’associazione. Nel secondo l’intervallo compre
 
 I dati provengono dalla **stessa coorte**. Dopo la diagnosi il ricordo delle esposizioni può cambiare. Raccogliere i dati in anticipo riduce questo problema, ma la categoria «uso almeno una volta» può nascondere forti differenze di dose. Anche i metodi per individuare i casi erano diversi. Una verifica utile sarebbe incrociare registri indipendenti di esposizione e valutazioni specialistiche in un’altra popolazione.
 
-**Per approfondire** · [Che cosa accade nei neuroni?](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#italiano) · [Come si studia la prevenzione?](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#italiano)
+**Per approfondire** · [Parkinsonismo tossico](https://github.com/OSRPC/open-parkinsons-research/wiki/Toxic-parkinsonism#italiano) · [Che cosa accade nei neuroni?](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#italiano) · [Come si studia la prevenzione?](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#italiano)
 
 [Enciclopedia del Parkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -77,7 +77,7 @@ El primer estudio encontró una asociación. En el segundo, el intervalo incluye
 
 Los datos proceden de la **misma cohorte**. El diagnóstico puede influir en el recuerdo de exposiciones pasadas. Recoger los datos antes reduce ese problema, aunque la categoría «uso alguna vez» puede ocultar diferencias de dosis. También variaba la forma de identificar los casos. Una comprobación útil sería combinar registros independientes de exposición y evaluaciones especializadas en otra población.
 
-**Para profundizar** · [¿Qué ocurre en las neuronas?](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#español) · [¿Cómo se investiga la prevención?](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#español)
+**Para profundizar** · [Parkinsonismo tóxico](https://github.com/OSRPC/open-parkinsons-research/wiki/Toxic-parkinsonism#español) · [¿Qué ocurre en las neuronas?](https://github.com/OSRPC/open-parkinsons-research/wiki/Brain-circuits-and-cell-biology#español) · [¿Cómo se investiga la prevención?](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#español)
 
 [Enciclopedia del párkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
