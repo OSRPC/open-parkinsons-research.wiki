@@ -26,6 +26,8 @@ Someone may walk steadily down a quiet corridor and freeze on turning into a cro
 
 These observations help describe a problem. A [clinical assessment](https://github.com/OSRPC/open-parkinsons-research/wiki/Clinical-diagnosis#english) considers other causes as well. See [rehabilitation for everyday activities](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#english).
 
+**[Freezing of gait and speech blocks](https://github.com/OSRPC/open-parkinsons-research/wiki/Freezing-of-gait-and-speech-blocks#english)**
+
 [Parkinson encyclopedia](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
 ## Italiano
@@ -54,6 +56,8 @@ Una persona può percorrere senza difficoltà un corridoio tranquillo e bloccars
 
 Queste osservazioni aiutano a descrivere il problema. La [valutazione clinica](https://github.com/OSRPC/open-parkinsons-research/wiki/Clinical-diagnosis#italiano) considera anche altre cause. Vedi la [riabilitazione nelle attività quotidiane](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#italiano).
 
+**[Blocchi della marcia e balbuzie](https://github.com/OSRPC/open-parkinsons-research/wiki/Freezing-of-gait-and-speech-blocks#italiano)**
+
 [Enciclopedia del Parkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
 ## Español
@@ -81,6 +85,8 @@ La **discinesia** es otro tipo de movimiento. Pueden aparecer movimientos involu
 Alguien puede caminar sin dificultad por un pasillo tranquilo y bloquearse al girar para entrar en una cocina llena de gente. Una prueba en línea recta puede pasar por alto la principal dificultad en casa. Al leer un estudio sobre bloqueos, conviene identificar qué giros o umbrales se evaluaron, si se registraron caídas fuera de la consulta y en qué [fase ON u OFF](https://github.com/OSRPC/open-parkinsons-research/wiki/Medicines-and-motor-fluctuations#español) se hicieron las mediciones.
 
 Estas observaciones ayudan a describir el problema. La [evaluación clínica](https://github.com/OSRPC/open-parkinsons-research/wiki/Clinical-diagnosis#español) también considera otras causas. Véase la [rehabilitación para las actividades diarias](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#español).
+
+**[Bloqueos de la marcha y tartamudez](https://github.com/OSRPC/open-parkinsons-research/wiki/Freezing-of-gait-and-speech-blocks#español)**
 
 [Enciclopedia del párkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
