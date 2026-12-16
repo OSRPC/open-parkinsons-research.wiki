@@ -26,7 +26,7 @@ Swallowing needs separate attention. Difficulty swallowing can let food or liqui
 
 A gain in walking ability is valuable in its own right. Establishing that exercise delays disease onset requires a [different type of study](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#english).
 
-**Related** · [Freezing and falls](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#english) · [Fatigue, sleep and mood](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#english)
+**Related** · [Freezing of gait and speech blocks](https://github.com/OSRPC/open-parkinsons-research/wiki/Freezing-of-gait-and-speech-blocks#english) · [Freezing and falls](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#english) · [Fatigue, sleep and mood](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#english)
 
 [Parkinson encyclopedia](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -56,7 +56,7 @@ La deglutizione richiede una valutazione specifica. In caso di difficoltà, cibo
 
 Camminare meglio è già un risultato importante. Per stabilire se l’esercizio ritardi l’esordio della malattia serve [un altro tipo di studio](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#italiano).
 
-**Voci correlate** · [Blocchi e cadute](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#italiano) · [Fatica, sonno e umore](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#italiano)
+**Voci correlate** · [Blocchi della marcia e balbuzie](https://github.com/OSRPC/open-parkinsons-research/wiki/Freezing-of-gait-and-speech-blocks#italiano) · [Blocchi e cadute](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#italiano) · [Fatica, sonno e umore](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#italiano)
 
 [Enciclopedia del Parkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -86,7 +86,7 @@ La deglución requiere atención específica. Si cuesta tragar, los alimentos o 
 
 Caminar mejor ya es un resultado valioso. Determinar si el ejercicio retrasa la aparición de la enfermedad requiere [otro tipo de estudio](https://github.com/OSRPC/open-parkinsons-research/wiki/Prevention-research#español).
 
-**Véase también** · [Bloqueos y caídas](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#español) · [Fatiga, sueño y ánimo](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#español)
+**Véase también** · [Bloqueos de la marcha y tartamudez](https://github.com/OSRPC/open-parkinsons-research/wiki/Freezing-of-gait-and-speech-blocks#español) · [Bloqueos y caídas](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#español) · [Fatiga, sueño y ánimo](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#español)
 
 [Enciclopedia del párkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
