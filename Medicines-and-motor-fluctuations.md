@@ -24,7 +24,7 @@ For initial treatment in early Parkinson’s, the [American Academy of Neurology
 
 Medication timing and changes require individual advice. Abrupt withdrawal of carbidopa–levodopa can be dangerous. A private note of timing and activities can help the clinical team interpret fluctuations.
 
-**Related** · [Continuous delivery and stimulation](https://github.com/OSRPC/open-parkinsons-research/wiki/Pumps-and-deep-brain-stimulation#english) · [Daily activities](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#english) · [Symptom relief and progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#english)
+**Related** · [Dietary levodopa and broad beans](https://github.com/OSRPC/open-parkinsons-research/wiki/Dietary-levodopa-and-broad-beans#english) · [Continuous delivery and stimulation](https://github.com/OSRPC/open-parkinsons-research/wiki/Pumps-and-deep-brain-stimulation#english) · [Daily activities](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#english) · [Symptom relief and progression](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#english)
 
 [Parkinson encyclopedia](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -52,7 +52,7 @@ La [discinesia](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-
 
 Gli orari e le modifiche della terapia vanno concordati individualmente. Sospendere bruscamente carbidopa e levodopa può essere pericoloso. Appunti privati su orari e attività possono aiutare il medico a interpretare le fluttuazioni.
 
-**Voci correlate** · [Infusioni e stimolazione](https://github.com/OSRPC/open-parkinsons-research/wiki/Pumps-and-deep-brain-stimulation#italiano) · [Attività quotidiane](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#italiano) · [Sollievo dai sintomi e progressione](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#italiano)
+**Voci correlate** · [Levodopa negli alimenti e fave](https://github.com/OSRPC/open-parkinsons-research/wiki/Dietary-levodopa-and-broad-beans#italiano) · [Infusioni e stimolazione](https://github.com/OSRPC/open-parkinsons-research/wiki/Pumps-and-deep-brain-stimulation#italiano) · [Attività quotidiane](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#italiano) · [Sollievo dai sintomi e progressione](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#italiano)
 
 [Enciclopedia del Parkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -80,7 +80,7 @@ La [discinesia](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-
 
 Los horarios y los cambios de medicación requieren orientación individual. Suspender bruscamente la carbidopa con levodopa puede ser peligroso. Un registro privado de horarios y actividades puede ayudar al equipo clínico a interpretar las fluctuaciones.
 
-**Véase también** · [Infusiones y estimulación](https://github.com/OSRPC/open-parkinsons-research/wiki/Pumps-and-deep-brain-stimulation#español) · [Actividades cotidianas](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#español) · [Alivio de síntomas y progresión](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#español)
+**Véase también** · [Levodopa en los alimentos y habas](https://github.com/OSRPC/open-parkinsons-research/wiki/Dietary-levodopa-and-broad-beans#español) · [Infusiones y estimulación](https://github.com/OSRPC/open-parkinsons-research/wiki/Pumps-and-deep-brain-stimulation#español) · [Actividades cotidianas](https://github.com/OSRPC/open-parkinsons-research/wiki/Rehabilitation-and-daily-activities#español) · [Alivio de síntomas y progresión](https://github.com/OSRPC/open-parkinsons-research/wiki/Experimental-therapies#español)
 
 [Enciclopedia del párkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
