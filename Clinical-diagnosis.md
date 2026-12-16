@@ -19,7 +19,7 @@
 
 Structural MRI can help investigate alternatives. When essential tremor and parkinsonism are difficult to distinguish, a specialist may request dopamine transporter imaging. An abnormal scan can occur in several disorders. [Biomarkers and tests](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-tests#english) explains what a result can answer.
 
-**Related** · [Movement signs](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#english) · [Other symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#english) · [When genetic counselling can help](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#english)
+**Related** · [Toxic parkinsonism](https://github.com/OSRPC/open-parkinsons-research/wiki/Toxic-parkinsonism#english) · [Movement signs](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#english) · [Other symptoms](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#english) · [When genetic counselling can help](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#english)
 
 [Parkinson encyclopedia](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#english) · [Sources](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -42,7 +42,7 @@ Il **parkinsonismo** è un insieme di segni motori. La **malattia di Parkinson**
 
 La risonanza magnetica strutturale può aiutare a cercare altre cause. Se è difficile distinguere il tremore essenziale dal parkinsonismo, lo specialista può richiedere un esame del trasportatore della dopamina. Un risultato anomalo può comparire in patologie diverse. Vedi [biomarcatori ed esami](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-tests#italiano).
 
-**Voci correlate** · [Segni motori](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#italiano) · [Altri sintomi](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#italiano) · [Consulenza genetica](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#italiano)
+**Voci correlate** · [Parkinsonismo tossico](https://github.com/OSRPC/open-parkinsons-research/wiki/Toxic-parkinsonism#italiano) · [Segni motori](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#italiano) · [Altri sintomi](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#italiano) · [Consulenza genetica](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#italiano)
 
 [Enciclopedia del Parkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#italiano) · [Fonti](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
@@ -65,7 +65,7 @@ El **parkinsonismo** es un conjunto de signos motores. La **enfermedad de Parkin
 
 La resonancia magnética estructural puede ayudar a investigar otras causas. Si cuesta distinguir el temblor esencial del parkinsonismo, el especialista puede solicitar una prueba del transportador de dopamina. Varias enfermedades pueden dar un resultado anormal. Véase [biomarcadores y pruebas](https://github.com/OSRPC/open-parkinsons-research/wiki/Biomarkers-and-tests#español).
 
-**Véase también** · [Signos motores](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#español) · [Otros síntomas](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#español) · [Asesoramiento genético](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#español)
+**Véase también** · [Parkinsonismo tóxico](https://github.com/OSRPC/open-parkinsons-research/wiki/Toxic-parkinsonism#español) · [Signos motores](https://github.com/OSRPC/open-parkinsons-research/wiki/Movement-symptoms#español) · [Otros síntomas](https://github.com/OSRPC/open-parkinsons-research/wiki/Symptoms-beyond-movement#español) · [Asesoramiento genético](https://github.com/OSRPC/open-parkinsons-research/wiki/Genetic-testing-and-counselling#español)
 
 [Enciclopedia del párkinson](https://github.com/OSRPC/open-parkinsons-research/wiki/Parkinson-encyclopedia#español) · [Fuentes](#sources) · [English](#english) · [Italiano](#italiano) · [Español](#español)
 
